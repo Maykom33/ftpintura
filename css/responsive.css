@@ -1,0 +1,10 @@
+@media (min-width:700px){.cards{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(3,1fr);grid-auto-rows:200px}.diffs,.tests{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr 1fr;align-items:center}}
+@media (min-width:1024px){
+ :root{--h:80px}.site-header{padding:0 clamp(24px,4vw,64px)}.burger{display:none}
+ nav{position:static;background:none;color:inherit;flex-direction:row;align-items:center;padding:0;clip-path:none;visibility:visible;gap:2rem}
+ nav a:not(.btn){font:600 .9rem var(--b);text-transform:none;position:relative}nav a.active:not(.btn){color:inherit}nav a:not(.btn):after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:var(--o);transition:width .3s}nav a.active:not(.btn):after{width:100%}
+ .cards{grid-template-columns:repeat(6,1fr)}.card{grid-column:span 2;min-height:420px}.card:nth-child(1),.card:nth-child(2),.card:nth-child(5),.card:nth-child(6){grid-column:span 3}.card:nth-child(1){min-height:520px}
+ .diffs{grid-template-columns:repeat(3,1fr)}.tests{grid-template-columns:repeat(3,1fr)}.quote{grid-template-columns:1fr 1.1fr;align-items:start}.gallery{grid-auto-rows:240px}
+}
+@media (min-width:1900px){.wrap{width:min(1560px,100% - 80px)}}
+@media (hover:none){.card p{max-height:8em;opacity:1}}
